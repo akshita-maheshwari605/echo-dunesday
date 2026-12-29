@@ -135,13 +135,13 @@ Make sure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git clone https://github.com/akshita-maheshwari605/echo-dunesday.git
 ```
 
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd YOUR-REPOSITORY
+cd echo-dunesday
 ```
 
 ### 3. Install Dependencies
